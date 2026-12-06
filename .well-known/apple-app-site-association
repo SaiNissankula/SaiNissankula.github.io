@@ -1,0 +1,13 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["YW7H95RZ79.com.sainissankula.liftlog"],
+        "components": [{ "/": "/r*", "comment": "Shared LiftLog routines and programs" }]
+      }
+    ]
+  },
+  "appclips": {
+    "apps": ["YW7H95RZ79.com.sainissankula.liftlog.Clip"]
+  }
+}
